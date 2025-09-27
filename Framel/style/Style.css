@@ -1,0 +1,17 @@
+nav{
+    background-color: orange;
+    color: white;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+}
+
+
+button{
+    background-color: orange;
+    color: white;
+    border: none;
+    padding: 5px;
+    border-radius: 5px;
+}
+
